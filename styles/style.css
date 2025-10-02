@@ -1,0 +1,224 @@
+/* Adicionar aqui toda a estilização criada para sua aplicação. */
+/*HEADER INICIO*/
+.header{
+    background-color: black;
+    border-bottom: 3px solid #32b9cd
+    ;
+}
+
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.navbar {
+    list-style: none;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #e3b062;
+    width: 400px;
+}   
+
+.header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* top right bottom left*/
+    padding: 0px 15px ;
+
+
+}
+
+
+.navbar a{
+    color: #e3b062;
+    text-decoration: none;
+
+}
+
+.agora a {
+    color: white;
+    font-weight: bold;
+
+}
+.titulo{
+    color: #32b9cd;
+}
+
+/*HEADER FIM*/
+
+
+/*BANNER*/
+
+.banner {
+    background-image: url(../assets/imgs/bg-jelly-fish-para_outras_pags.png);
+    background-size: cover;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center ;
+}
+
+.banner .container{
+display: flex;
+margin: 0;
+width: 100%;
+height: 100%;
+justify-content: center;
+align-items: center;
+}
+
+.banner .container p{
+    color: white;
+    width: 150px;
+    font-size: 25px;
+}
+
+.banner .container span {
+    font-weight: bold;
+
+
+}
+
+/*BANNER FIM*/
+
+/*social inicio */
+
+.social {
+    height: 400px;
+    width: 100%;
+    background-color:gainsboro
+
+}
+
+.social .container {
+display: flex;
+justify-content: center;
+align-items: center;
+width: 100%;
+height: 100%;
+}
+
+.boxes {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 250px;
+    flex-direction: column;
+}
+
+.box img {
+    height: 40%;
+    width: 40%;
+}
+
+.box h4 {
+    color:blueviolet
+}
+
+/*SOCIAL FIM*/
+
+/* footer inicio */
+
+.footer{
+    background-color: #32b9cd;
+
+}
+
+.footer .container{
+    color: white;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    padding: 5px 0px;
+}
+/* footer fim */
+
+/*LOGIN*/
+.login{
+    height: 600px;
+    background-image: url(../assets/imgs/bg-jelly-fish-para_outras_pags.png);
+    background-size: cover;
+}
+
+.login .container{
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card  {
+ background-color: rgb(248, 248, 227, 0.8);
+ width: 700px;
+ height: 250px;
+ display:flex;
+ justify-content:center;
+ align-items: center;
+ flex-direction: column ;
+ border-radius: 10px;
+
+}
+
+.card-cadastro  {
+ background-color: rgb(248, 248, 227, 0.8);
+ width: 700px;
+ height: 450px;
+ display:flex;
+ justify-content:center;
+ align-items: center;
+ flex-direction: column ;
+ border-radius: 10px;
+
+}
+
+
+.card h2, span{
+    color: rgb(209, 92, 112);
+}
+
+.botao {
+    cursor: pointer;
+    background-color:indianred;
+    color: white;
+    display: flex;
+    border: none;
+    justify-content:center;
+    align-items: center;
+    border-radius: 5px;
+    margin: 25px;
+    width: 100px;
+    height: 25px;
+}
+.botao:hover{
+    background-color: red;
+}
+.campo input{
+    border-radius: 10px;
+    border-color: #32b9cd;
+    height: 30px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+.container .formulario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+::placeholder{
+text-align: center;
+}
